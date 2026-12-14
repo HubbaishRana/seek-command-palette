@@ -1,0 +1,19 @@
+/*! Seek · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./seek.css";
+ * The pack colours become Tailwind colours (bg-seek-accent, text-seek-ink, border-seek-accent/40 ...),
+ * and changing them here recolours every Seek component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'seek-accent': 'var(--seek-accent)', 'seek-ink': 'var(--seek-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-seek-accent: #ffd84a;
+  --color-seek-ink: #231b00;
+}
+
+@layer base {
+  :root {
+    --seek-accent: var(--color-seek-accent);
+    --seek-ink: var(--color-seek-ink);
+  }
+}
